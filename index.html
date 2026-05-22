@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Gate Dashboard</title>
+
+  <style>
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0f172a;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: #1e293b;
+      padding: 30px;
+      border-radius: 12px;
+      width: 350px;
+      text-align: center;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    #status {
+      font-size: 28px;
+      margin: 20px 0;
+      color: #38bdf8;
+    }
+
+    button {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      background-color: #38bdf8;
+      color: black;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0ea5e9;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Smart Gate Dashboard</h1>
+
+    <div id="status">Gate Closed</div>
+
+    <button onclick="toggleGate()">
+      Simulate Sensor
+    </button>
+
+  </div>
+
+  <script>
+
+    let gateOpen = false;
+
+    function toggleGate() {
+
+      const status = document.getElementById("status");
+
+      if (!gateOpen) {
+
+        status.innerHTML = "Gate Open";
+        gateOpen = true;
+
+      } else {
+
+        status.innerHTML = "Gate Closed";
+        gateOpen = false;
+      }
+    }
+
+  </script>
+
+</body>
+</html>
